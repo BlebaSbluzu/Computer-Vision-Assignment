@@ -1,5 +1,6 @@
 import cv2 as cv
 import time
+import numpy as np
 
 # Process image without opencv
 def threshold(thresh, img):
